@@ -1,0 +1,12 @@
+[Unit]
+Description=Venom RX HT DIGITAL telemetry display
+After=local-fs.target systemd-udev-settle.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/ht_digital_temp.py --quiet
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
