@@ -1,4 +1,4 @@
-# Venom RX Digital Nexus Linux Display Viewer for Linux
+# Venom RX Digital Nexus Display Viewer for Linux
 
 ## Description
 
